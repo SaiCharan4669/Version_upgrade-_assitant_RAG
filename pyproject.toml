@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "version-aware-upgrade-assistant"
+version = "0.1.0"
+description = "A version-aware assistant for software library upgrades"
+requires-python = ">=3.12"
+dependencies = [
+    "requests>=2.31,<3",
+    "pydantic>=2.5,<3",
+    "packaging>=23",
+    "numpy>=1.26",
+]
+
+[project.optional-dependencies]
+dev = ["pytest","httpx"]
+
+
+llm = ["google-genai>=1.0", "python-dotenv>=1.0"]
+api = ["fastapi>=0.110", "uvicorn>=0.29"]
+
+
+embed = ["sentence-transformers>=3"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

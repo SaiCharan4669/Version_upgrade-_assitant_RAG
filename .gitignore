@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# vir env
+.venv/
+venv/
+
+#env variables 
+.env
+.env.*
+!.env.example
+
+# local data
+data/raw/*
+data/processed/*
+
+
+#place holders
+!data/raw/.gitkeep
+!data/processed/.gitkeep
